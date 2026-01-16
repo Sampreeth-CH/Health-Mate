@@ -1,0 +1,51 @@
+import React from 'react'
+import { assets } from '../assets/assets'
+
+const Footer = () => {
+  return (
+    <div className='md:mx-10'>
+      <div className='flex flex-col sm:grid grid-cols-[3fr_1fr_1fr] gap-14 my-10 mt-40 text-sm'>
+        {/* -----1st section ------- */}
+        <div>
+          <img className='mb-5 w-40 ' src={assets.logo} alt='' />
+          <p className='w-full md:w-2/3 text-gray-600 leading-6'>
+            Health-Mate is an online platform designed to simplify doctor
+            appointment booking. It allows patients to search for doctors and
+            schedule appointments with ease. The system helps reduce waiting
+            time by managing appointments efficiently. Doctors can organize
+            their schedules and handle patient consultations smoothly.
+            Health-Mate aims to make healthcare access faster, easier, and more
+            reliable.
+          </p>
+        </div>
+        {/* -----2nd section ------- */}
+        <div>
+          <p className='text-xl font-medium mb-5'>COMPANY</p>
+          <ul className='flex flex-col gap-2 text-gray-600'>
+            <li>Home</li>
+            <li>About Us</li>
+            <li>Contact Us</li>
+            <li>Privacy Policy</li>
+          </ul>
+        </div>
+        {/* -----3rd section ------- */}
+        <div>
+          <p className='text-xl font-medium mb-5'>GET IN TOUCH</p>
+          <ul className='flex flex-col gap-2 text-gray-600'>
+            <li>+91-9902220595</li>
+            <li>sampreethchsampreethch@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+      {/* ========Copy Right text ========= */}
+      <div>
+        <hr />
+        <p className='py-5 text-ms text-center'>
+          Copyright 2025 @ HealthMate - All Right Reserved.
+        </p>
+      </div>
+    </div>
+  )
+}
+
+export default Footer
